@@ -1,4 +1,4 @@
-Welcome to the v3s3-codeigniter3 wiki!
+Welcome to the V3s3 wiki!
 
 This is part of a collection of repositories which provides an implementation of a simple storage system RESTful API using different PHP Frameworks. The project aims to directly compare the differences in setup and syntax between each of the represented frameworks.
 
